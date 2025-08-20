@@ -1,0 +1,29 @@
+1). #first question leetcode 1929:
+
+  class Solution:
+    def getConcatenation(self, nums: List[int]) -> List[int]:
+        arr = nums*2
+        return arr
+
+2). #second question leetcode 2235:
+    class Solution:
+    def sum(self, num1: int, num2: int) -> int:
+        return num1 + num2
+
+
+3). #third question leetcode 283 (Dont use the extra space):
+    class Solution:
+    def moveZeroes(self, nums: List[int]) -> None:
+        """
+        Do not return anything, modify nums in-place instead.
+        """
+        i = 0
+        j = 0
+        while j < len(nums):
+            if nums[j] != 0:
+                nums[i],nums[j] = nums[j],nums[i]
+                i += 1
+            j+=1
+        
+
+        
